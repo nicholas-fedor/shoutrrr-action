@@ -1,1 +1,1 @@
-FROM docker.io/nickfedor/shoutrrr:0.26.0@sha256:b8e54fa6989042ec1e9961f180001545d2f6f8cb504da4b19150820dd2afafde
+FROM docker.io/nickfedor/shoutrrr:0.27.0@sha256:801d138265d5e5d0d1e31cb25037f5b6b35cade5450f8e67566e34c4a1a1f863
